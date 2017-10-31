@@ -1,3 +1,17 @@
+## Database & Store
+
+``` javascript
+store.model('blog');
+store.model('blog', { id });
+// Model { id, store }
+```
+
+``` javascript
+db.model('blog');
+db.model('blog', { id });
+// Model { id, store, database }
+```
+
 ## Routes
 
 ``` javascript
@@ -8,7 +22,9 @@ export default Route.extend({
     return this.get('db').model('blog', { id });
   }
 });
+```
 
+``` javascript
 // blog/:blog_id/posts
 export default Route.extend({
   model() {
@@ -34,7 +50,9 @@ export default Model.extend({
   posts: model('blog/posts', { blog: prop() }), // prop() => prop('this') => this
 
 });
+```
 
+``` javascript
 // models/blog/posts
 export default Model.extend({
 
