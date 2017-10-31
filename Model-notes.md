@@ -1,3 +1,5 @@
+## Routes
+
 ``` javascript
 // blog/:blog_id
 export default Route.extend({
@@ -14,7 +16,11 @@ export default Route.extend({
     return this.get('db').model('blog/posts', { blog });
   }
 });
+```
 
+## Models
+
+``` javascript
 // models/blog
 export default Model.extend({
 
